@@ -146,7 +146,8 @@ header.site nav a:hover { color: var(--text); }
     width: 100%;
     margin-left: 0;
     justify-content: center;
-    gap: 16px;
+    flex-wrap: wrap;
+    gap: 6px 16px;
   }
 }
 
@@ -197,6 +198,30 @@ header.site nav a:hover { color: var(--text); }
 .feature a {
   color: var(--accent);
 }
+
+/* EV lead section on the home page */
+.ev {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+.ev h2 {
+  font-size: 1.35rem;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.ev p, .ev li { color: var(--muted); }
+.ev ul { padding-left: 22px; margin: 12px 0; }
+.ev li { margin-bottom: 6px; }
+.ev strong { color: var(--text); }
+.ev a { color: var(--accent); }
+
+.section-note {
+  color: var(--muted);
+  margin: -8px 0 16px;
+}
+.section-note a { color: var(--accent); }
 
 /* Content pages */
 main.page {
